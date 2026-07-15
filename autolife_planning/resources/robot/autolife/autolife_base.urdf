@@ -1074,7 +1074,7 @@
     </collision>
   </link>
   <joint name="Joint_Camera_Head_Right_Eye" type="fixed">
-    <origin xyz="0.084411 0.030726 -0.078819" rpy="0 1.4835 0.00014801" />
+    <origin xyz="0.0669650173844115 0.0259434782613443 -0.0758898126807258" rpy="1.48108696306956 -0.00435381378025834 1.61452075786303" />
     <parent link="Link_Neck_Yaw_to_Head" />
     <child link="Link_Camera_Head_Right_Eye" />
     <axis xyz="0 0 0" />
@@ -1102,7 +1102,7 @@
     </collision>
   </link>
   <joint name="Joint_Camera_Head_Left_Eye" type="fixed">
-    <origin xyz="0.0844206542030591 -0.0322604144899466 -0.0788188245292203" rpy="0 1.48352986419485 0.000148012304017896" />
+    <origin xyz="0.0710089438542655 -0.0383762597375281 -0.0777846525186187" rpy="1.49776014146278 -0.0029340040779593 1.60371007251458" />
     <parent link="Link_Neck_Yaw_to_Head" />
     <child link="Link_Camera_Head_Left_Eye" />
     <axis xyz="0 0 0" />
@@ -1158,7 +1158,7 @@
     </collision>
   </link>
   <joint name="Joint_Camera_Head_Forehead" type="fixed">
-    <origin xyz="0.080891 -0.00076689 -0.11443" rpy="0 1.1 0.000148" />
+    <origin xyz="0.06739729446536 -0.0382426991074103 -0.113920570622836" rpy="1.20934479837176 -0.00287331084117715 1.61223926738007" />
     <parent link="Link_Neck_Yaw_to_Head" />
     <child link="Link_Camera_Head_Forehead" />
     <axis xyz="0 0 0" />
